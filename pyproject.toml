@@ -55,3 +55,6 @@ local_scheme = "no-local-version"
 include = [
     'numba_progress'
 ]
+
+[tool.setuptools.package-data]
+numba_progress = ["*.pyi", "py.typed"]
